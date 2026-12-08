@@ -25,7 +25,7 @@ const projects = [
     title: "Iso Middle Earth",
     description:
       "An isometric world-builder set in Tolkien's Middle-earth. Create and shape your own landscapes across 7 realms — Shire, Gondor, Mordor, Lothlórien, Rohan, Moria, and Rivendell — tile by tile.",
-    logo: "https://isomiddleearth.com/logo.png",
+    logo: "/isomiddleearth.png",
     url: "https://isomiddleearth.com/",
     github: "https://github.com/hasanharman/isomiddleearth",
     stars: "321",

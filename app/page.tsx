@@ -45,7 +45,7 @@ export default function Home() {
       date: "2026",
       description:
         "An isometric world-builder set in Tolkien's Middle-earth. Create and shape your own landscapes across 7 realms, tile by tile.",
-      logo: "https://isomiddleearth.com/logo.png",
+      logo: "/isomiddleearth.png",
       url: "https://isomiddleearth.com/",
       github: "https://github.com/hasanharman/isomiddleearth",
       isRounded: true,
@@ -120,7 +120,7 @@ export default function Home() {
 
   const experiences = [
     {
-      title: "Frontend Developer",
+      title: "Product Engineer",
       company: "OneUp",
       date: "Dec 2025 - Today",
       description:
@@ -206,7 +206,7 @@ export default function Home() {
         />
         <h2 className="text-2xl font-semibold">Hasan Harman</h2>
         <p className="text-muted-foreground ">
-          Curious engineer & Frontend developer from Mersin 🌴 🇹🇷
+          Curious product engineer from Türkiye 🌴 🇹🇷
         </p>
         <SocialMediaButtons />
         <PhotoFrames images={images} />

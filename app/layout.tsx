@@ -20,18 +20,18 @@ const font = Questrial({
 });
 
 const defaultOg = ogImageUrl({
-  title: "Curious engineer & frontend developer",
+  title: "Curious product engineer",
   label: "Portfolio",
-  desc: "Animations, writings, and interactive UI experiments from Mersin.",
+  desc: "Animations, writings, and interactive UI experiments from Türkiye.",
 });
 
 export const metadata: Metadata = {
   title: "Hasan Harman",
-  description: "Curious engineer & Frontend developer from Mersin 🌴 🇹🇷",
+  description: "Curious product engineer from Türkiye 🌴 🇹🇷",
   metadataBase: new URL("https://www.hasanharman.dev/"),
   openGraph: {
     title: "Hasan Harman",
-    description: "Curious engineer & Frontend developer from Mersin.",
+    description: "Curious product engineer from Türkiye.",
     type: "website",
     images: [{ url: defaultOg, width: 1200, height: 630, alt: "Hasan Harman" }],
   },

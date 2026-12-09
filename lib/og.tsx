@@ -54,10 +54,12 @@ export async function labStill(slug: string) {
 type CardProps = { title: string; label: string; description: string | null; meta: string | null };
 
 const INSET = 48;
-const LINE = "rgba(255,255,255,0.14)";
-const MUTED = "#a1a1a1";
+const BG = "#faf9f7";
+const INK = "#171717";
+const LINE = "rgba(0,0,0,0.08)";
+const MUTED = "#737373";
 
-/** Black canvas with shadcn-style hairline guides; `split` adds a vertical guide at that x. */
+/** Warm off-white canvas with shadcn-style hairline guides; `split` adds a vertical guide at that x. */
 function Frame({ split, children }: { split?: number; children: React.ReactNode }) {
   const guides = [
     { left: 0, right: 0, top: INSET, height: 1 },
@@ -73,9 +75,9 @@ function Frame({ split, children }: { split?: number; children: React.ReactNode 
         width: "100%",
         display: "flex",
         position: "relative",
-        background: "#000",
+        background: BG,
         fontFamily: "Geist",
-        color: "#fff",
+        color: INK,
       }}
     >
       {children}
@@ -157,7 +159,7 @@ export function StageCard({
             </div>
           ) : null}
         </div>
-        <div style={{ ...mono, color: "#fff" }}>{code}</div>
+        <div style={{ ...mono, color: INK }}>{code}</div>
       </div>
       {/* eslint-disable-next-line @next/next/no-img-element -- Satori renders plain <img>. */}
       <img
